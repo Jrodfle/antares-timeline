@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+/* react-calendar-timeline default tweaks */
+.rct-item {
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+.rct-sidebar .rct-sidebar-row {
+  font-size: 0.9rem;
+}
